@@ -1,0 +1,1207 @@
+A LITTLE TECH FOR YOU (ALT4U)
+MASTER SOURCE DOCUMENT FOR WEBSITE GENERATION
+Prepared from available project context and prior ALT4U discussion context.
+Last updated: 2026-07-02
+
+IMPORTANT USE NOTE
+This document is written as source material for generating an A Little Tech For You website. It should be treated as the approved base information for the brand, business, current offerings, future direction, and tool/product roadmap. Do not invent facts beyond what is stated here. If a detail is marked as future, beta, coming soon, optional, or not yet launched, the generated website must not present it as already live. Do not include API keys, passwords, tokens, or credentials in any public website output.
+
+============================================================
+1. CORE IDENTITY
+============================================================
+
+Official business/project name:
+A Little Tech For You
+
+Common short forms:
+ALT4U
+ALittleTechForYou
+A Little Tech For You
+
+Primary domain direction:
+alittletechforyou.com
+
+Possible public contact/admin email direction:
+hello@alittletechforyou.com
+
+Potential personalized domain email direction:
+danish@alittletechforyou.com
+
+High-level description:
+A Little Tech For You is a friendly technology consulting, website-building, AI consulting, and automation platform that helps small businesses, creators, professionals, organizations, beginners, older adults, and learners use technology practically without jargon.
+
+Current public positioning:
+Website development, AI consulting, and workflow automation for small businesses, creators, professionals, and organizations.
+
+Current concise positioning line:
+Technology that works for your business.
+
+Current site/product description:
+A video-first technology learning app with short animated lessons, guided walkthroughs, simple chat, and consulting options, currently launching with practical consulting and website-building services before the larger learning/video/AI platform is fully released.
+
+Brand promise:
+Practical technology solutions, explained clearly, built affordably, and delivered without jargon or fluff.
+
+Main value:
+ALT4U makes confusing or intimidating technology feel useful, understandable, and approachable. It helps people and businesses choose, build, and use the right tools instead of getting overwhelmed by technical complexity.
+
+Current stage:
+ALT4U is starting small with consulting, website development, AI consulting, automation tools, business tech consulting, and custom AI integrations. The future vision includes a video-first learning platform, guided walkthroughs, AI-generated educational videos, chat assistance, a talking avatar/support companion, and a larger B2B AI suite for small and established businesses.
+
+============================================================
+2. FOUNDER / PUBLIC-FACING CREDIBILITY CONTEXT
+============================================================
+
+Founder / primary builder context:
+Danish Nadar is the person associated with the ALT4U project and its technical buildout.
+
+Relevant public profile direction:
+Danish Nadar is an AI Engineer and Full-Stack Developer studying Artificial Intelligence at Illinois Institute of Technology. He has experience with AI systems, full-stack web applications, React, JavaScript/TypeScript, Python, REST APIs, Vercel, Hugging Face, prompt/context engineering, rapid prototyping, robotics, computer vision, cloud/network technology, and practical AI tool development.
+
+Education context that may support founder credibility:
+- Illinois Institute of Technology, combined B.S. and M.A.S. in Artificial Intelligence, expected May 2027.
+- A.A.S. in Cloud Computing and Network Technology, Montgomery College, April 2023.
+
+Relevant technical strengths:
+- AI engineering
+- Full-stack development
+- Website development
+- Automation
+- Hugging Face integration
+- Vercel deployment
+- Supabase/PostgreSQL direction
+- Stripe checkout integration
+- GitHub automation
+- Prompt/context engineering
+- Fast MVP building
+- Practical AI system design
+- Robotics/computer vision background
+
+How founder credibility should be framed:
+Frame Danish as a practical builder who can explain technical concepts clearly and turn business needs into working tools. The tone should be competent and approachable, not arrogant, overly corporate, or buzzword-heavy.
+
+Do not overdo founder bio on the ALT4U website unless the page specifically needs it. The business should feel useful and client-focused, not only like a personal portfolio.
+
+============================================================
+3. WHY ALT4U EXISTS
+============================================================
+
+Core reason:
+A Little Tech For You was created because technology should work for everyone, not just people who already understand technical systems. Many small businesses, creators, older adults, beginners, professionals, and organizations know they need better websites, AI tools, automations, and software workflows, but they do not always know where to start.
+
+Plain-English mission:
+Help people and businesses use technology with confidence by building practical websites, AI tools, automations, tutorials, and support systems that are easy to understand and actually useful.
+
+Deeper mission:
+ALT4U exists to close the gap between powerful modern technology and the people who could benefit from it but do not have the time, technical background, or budget to figure it out alone.
+
+Current about-page direction:
+Starting Small. Building Something Big.
+
+Current about-page message:
+ALT4U launched with practical website consulting and is growing into a full AI platform for small businesses. The brand is early-stage but intentionally building toward something bigger.
+
+Belief statement:
+Technology should work for everyone, not only the tech-savvy.
+
+Service philosophy:
+ALT4U builds what the client actually needs, not the most impressive-sounding thing on paper. The focus is practical usefulness, clear communication, trust, and follow-through.
+
+============================================================
+4. TARGET AUDIENCES
+============================================================
+
+Primary current audiences:
+- Small businesses
+- Creators
+- Professionals
+- Job seekers
+- Students
+- Consultants / independent service providers
+- Small organizations
+- Community organizations
+- Business owners who need a website
+- Business owners who want to understand AI without being overwhelmed
+- People who need practical technical help
+
+Secondary / future audiences:
+- Older adults who need beginner-friendly tech guidance
+- Beginners learning basic technology skills
+- Non-technical professionals
+- Established businesses that want larger AI systems
+- Teams that need workflow automation
+- Companies that want custom internal tools
+- Companies that want customer-facing AI assistants or chatbots
+- Learners who want short technology tutorials
+
+Audience feelings to address:
+- “I know I need a website, but I do not know how to make it look professional.”
+- “I keep hearing about AI, but I do not know what actually helps my business.”
+- “My business has repetitive tasks that waste time.”
+- “I need a clear plan, not a confusing technical lecture.”
+- “I want someone who can build it and explain it in normal language.”
+- “I am not trying to become a software engineer. I just need the technology to work.”
+
+Tone toward users:
+Patient, helpful, plain-English, non-judgmental, practical, respectful, and friendly.
+
+============================================================
+5. BRAND PERSONALITY AND VOICE
+============================================================
+
+Brand personality:
+- Friendly tech expert
+- Clear teacher
+- Practical builder
+- Approachable consultant
+- Modern but not cold
+- Premium but not intimidating
+- Helpful without being cheesy
+- Human, honest, direct, and grounded
+
+Preferred voice:
+- Plain English
+- Confident but not arrogant
+- Helpful but not babying the user
+- Practical and realistic
+- Human-sounding
+- Clear about what is live now and what is coming soon
+- Results-focused
+- Beginner-friendly without sounding childish
+
+Avoid:
+- Overly generic AI-written wording
+- Empty startup buzzwords
+- Overpromising unlaunched features
+- Sounding like a nonprofit
+- Sounding like a huge enterprise company when the business is still early-stage
+- Too much jargon
+- Too much hype
+- Fake testimonials
+- Fake client names
+- Fake metrics
+- Pretending future video/avatar/AI platform features are already live
+- Presenting the Starter website generator as a template filler
+
+Approved style phrases and ideas:
+- No jargon. No fluff.
+- Practical technology solutions.
+- Technology that works for your business.
+- Starting small. Building something big.
+- Clear, fast, and practical.
+- We help you use the right technology without getting buried in confusing tools.
+- Build what you actually need.
+- We explain what we are building and why.
+- You focus on your business. We handle the tech.
+
+============================================================
+6. VISUAL BRAND AND DESIGN DIRECTION
+============================================================
+
+Logo direction:
+The logo should feel premium, friendly, minimalist, approachable, and tech-oriented. It should not look like a nonprofit logo. It should be simple and iconic, with the kind of recognizability associated with simple major tech logos. It should use the existing ALT4U palette/logo direction where possible.
+
+Visual design direction:
+- Modern, clean, professional
+- Friendly technology look
+- Premium but approachable
+- Easy on the eyes
+- Not cluttered
+- Clear hierarchy
+- Strong CTAs
+- Mobile-friendly
+- Good spacing
+- Soft but confident design language
+- Works for small business owners and nontechnical clients
+
+Current CSS brand colors found in the project:
+- Primary blue: #2563EB
+- Blue light: #EFF6FF
+- Dark navy / blue-dark: #0F172A
+- Orange accent: #C05621
+- Orange light: #FFF7ED
+- Green: #15803D
+- Red: #DC2626
+- White: #FFFFFF
+- Gray 50: #F8FAFC
+- Gray 100: #F1F5F9
+- Gray 200: #E2E8F0
+- Gray 300: #CBD5E1
+- Gray 400: #64748B
+- Gray 600: #475569
+- Gray 700: #334155
+- Gray 800: #111827
+
+Current dark-mode direction:
+- Dark background: #0F172A / #111827
+- Light text: #F8FAFC / #E5EDF8
+- Lighter blue: #8CB4FF
+- Warm orange: #F6AD55
+
+Current font direction:
+Inter / Segoe UI / modern system sans-serif.
+
+Design should not be overly flashy unless specifically making an AI/automation feature section. For the public launch site, prioritize clarity and trust over spectacle.
+
+============================================================
+7. CURRENT PUBLIC WEBSITE STRUCTURE DIRECTION
+============================================================
+
+Important launch constraint from prior direction:
+Initial launch should keep the public navigation simple. The public navbar should mainly show Services and About. The Services dropdown should show Private Consulting and Website Building / Website Consulting. Membership should not appear as a public tab. Video/avatar/chat/ask/lessons features should be hidden or marked Coming Soon until they are production-ready and until GPU/video infrastructure is ready.
+
+Current visible/public pages in the project include:
+- Home / index
+- Private Consulting
+- Website Building
+- About
+- Contact
+- Business Portal / admin-style area
+- Ask
+- Chat
+- Lessons
+- Videos
+- AI Studio
+- Membership
+
+However, for the current launch, the preferred public-facing version should emphasize:
+- Home
+- Services
+- Private Consulting
+- Website Building
+- About
+- Contact or Book Consultation
+
+Features to hide or mark as Coming Soon for current public launch:
+- Membership
+- AI Studio
+- Full video/avatar generation tools
+- Advanced learning/video subscription
+- Ask/Chat/Lessons/Videos if they are not production-ready
+
+The website can mention future video learning and AI platform direction, but it must make clear these are in development or coming soon.
+
+============================================================
+8. CURRENT HOMEPAGE CONTENT DIRECTION
+============================================================
+
+Current homepage hero headline direction:
+Technology That Works For Your Business
+
+Current rotating/target words used in the hero:
+Small Teams
+Creators
+Your Goals
+
+Current homepage hero paragraph:
+We help small businesses, creators, and organizations build websites, integrate AI tools, and automate their workflows — practically, affordably, and without the jargon.
+
+Primary homepage CTA ideas:
+- Book a Consultation
+- Start Your Website
+
+Current “How We Work With You” section:
+Clear, fast, and practical — from first call to launch.
+
+Steps:
+1. Understand Your Needs
+We learn your goals, then build a clear plan around them.
+
+2. Build & Integrate
+We design and deliver your solution — website, AI tool, or workflow.
+
+3. Launch & Support
+We launch with you and stay available for follow-up.
+
+Current homepage service cards:
+1. Website Design & Development
+Clean, modern websites built for your goals — from simple profiles to full business sites with custom branding.
+
+2. AI Consulting
+Strategic guidance on where AI can save time, reduce costs, and meaningfully grow your business.
+
+3. Workflow Automation
+Automate repetitive tasks so your team can focus on high-value work that actually moves the needle.
+
+4. Chatbots & AI Assistants
+Custom AI assistants that answer questions and support your customers 24/7 without extra headcount.
+
+5. Custom Internal Tools
+Software built for your team’s exact workflow — dashboards, scripts, automations, and integrations.
+
+6. Tech Strategy & Support
+Expert guidance on choosing and implementing the right technology stack for your organization.
+
+7. All-in-One AI Suite
+A unified platform built for businesses ready to leverage AI — intelligently. Automate, analyze, and scale from one place.
+
+Important note on All-in-One AI Suite:
+This is a future/larger platform direction. Do not imply it is fully launched unless the page explicitly labels it as future, coming soon, beta, or in development.
+
+Current homepage trust/value section direction:
+The Smarter Way to Grow Your Business
+
+Supporting paragraph:
+We combine deep technology expertise with practical AI implementation — so you get solutions that actually work in the real world, not just in demos.
+
+Proof/value bullets:
+- AI tools tailored to your exact workflow and team size
+- Websites built for conversion, not just aesthetics
+- Automation that saves real hours every week
+- Plain-English communication throughout every project
+- Ongoing support after every launch
+
+Current homepage CTA:
+Start a Conversation
+
+Current video section direction:
+Tech Education Videos
+Beginner-friendly video lessons covering tech essentials — coming soon.
+
+============================================================
+9. ABOUT PAGE CONTENT DIRECTION
+============================================================
+
+About page headline:
+Starting Small. Building Something Big.
+
+About page intro:
+We launched with practical website consulting and we are growing into a full AI platform for small businesses. You are here early — and that is exciting.
+
+Why ALT4U was built:
+A Little Tech For You was created because technology should work for everyone — not just the tech-savvy. ALT4U helps small businesses, creators, and organizations cut through the confusion and start using technology practically.
+
+Current work:
+Right now ALT4U offers hands-on website consulting and website-building services for small businesses and professionals. The team works directly with clients, moves fast, and communicates in plain language.
+
+Future direction:
+ALT4U is growing toward a larger platform that makes powerful AI tools accessible to every small business without the learning curve or the confusion of managing multiple tools.
+
+Core beliefs:
+1. Clarity First
+We communicate in plain language — no jargon, no fluff. Clients should always know what is being built and why.
+
+2. Privacy & Trust
+Client data and customer data should be handled carefully. Security should be considered in everything ALT4U creates.
+
+3. Practical Solutions
+ALT4U builds what the client actually needs, not the most impressive thing on paper.
+
+Where ALT4U is headed:
+- Video Learning Suite
+- AI consulting and automation tools
+- Chat assistance
+- Custom AI workflows
+- Business AI suite
+- Future video/avatar generation tools
+
+============================================================
+10. PRIVATE CONSULTING OFFER
+============================================================
+
+Current consulting page headline:
+Expert Tech Consulting for Your Business
+
+Current consulting page paragraph:
+Book a session with a friendly expert who will help you choose, build, and implement the right technology for your specific needs.
+
+Current consulting price:
+$70 / 30 minutes
+One-time payment
+No subscription required
+
+Current consulting CTA:
+Book & Pay — $70
+Payment unlocks the scheduling form.
+
+Consulting can help with:
+- Designing and building a website for a business
+- Choosing and integrating the right AI tools for a workflow
+- Automating repetitive tasks to save time and money
+- Building custom chatbots and AI assistants for customers
+- Developing internal dashboards and custom business tools
+- Creating a practical tech strategy
+- Reviewing data security and online safety posture
+- Setting up and integrating business software and apps
+- Tech training and onboarding for individuals or teams
+- General tech troubleshooting and implementation support
+
+How consulting works:
+1. Client chooses preferred day and time.
+2. ALT4U calls or video chats with the client.
+3. ALT4U discusses the client’s goals and recommends practical solutions.
+4. ALT4U sends a clear action plan the client can keep.
+
+Response expectation:
+The site currently says clients can fill out the form and ALT4U will reach out within 24 hours.
+
+Consulting tone:
+Friendly, expert, clear, business-focused, practical, no jargon.
+
+============================================================
+11. WEBSITE BUILDING OFFER
+============================================================
+
+Current website building headline:
+We’ll Build Your Website
+
+Current website building paragraph:
+From a fast profile generation to a fully custom business site — starting from $199, designed to represent you professionally.
+
+Important positioning update:
+The Starter website product should not be described as a simple template filler. It should be described as dynamic website generation from approved customer source material and request details.
+
+Current website-building tier structure:
+
+A. Starter
+Visible price: $199 one-time
+Student discount: 25% off with .edu verification
+Student price at 25% off: $149.25
+
+Starter is best for:
+- Personal brands
+- Job seekers
+- Students
+- Simple professional profile sites
+- Fast, affordable first websites
+- People with a resume, LinkedIn export, portfolio notes, or business notes
+
+Starter includes:
+- Dynamic website code generated from source material
+- Clean, mobile-friendly profile page / website
+- Name, bio, skills, contact, and relevant sections when supported by source material
+- Fastest and most affordable website option
+- Generated static website files
+- GitHub repository creation/push
+- Vercel deployment / live site link
+
+Starter does not include, unless later added manually:
+- Consultant-guided custom build
+- Custom design and branding strategy
+- Multi-page website
+- Custom domain setup
+- Deep revision rounds
+- E-commerce, booking, or complex integrations
+
+Important clarification:
+The Starter flow deploys to Vercel and returns a live Vercel link. “Hosting & domain setup” should be interpreted as not including custom domain setup or managed hosting/domain configuration, not that the generated site has no live link.
+
+B. Professional
+Visible price: $1,199 one-time
+
+Professional is best for:
+- Professionals
+- Small business owners
+- Consultants
+- Businesses that need a more intentional website
+- Clients who want direct communication and custom planning
+
+Professional includes:
+- Consultant-guided website build
+- Direct communication to add requirements and features
+- Custom structure, sections, and brand fit
+- Better reflection of business goals, brand identity, and audience
+- More human involvement than Starter
+
+Professional currently does not include by default:
+- Multiple revision rounds
+- E-commerce or booking integration
+- Ongoing maintenance and support
+
+Important cleanup note:
+Some older app/client-side code may still reference older copy such as Starter $500 or Professional $1,500. Current visible pricing in the website page is Starter $199 and Professional $1,199. Future generated website copy should use the current visible pricing unless intentionally updated.
+
+C. Premium
+Status: Coming Soon
+
+Premium future direction:
+- Multiple consulting touchpoints
+- Expanded website strategy and planning
+- Built for advanced business website needs
+- Full scope details coming later
+
+Premium should not be sold as live unless the business has finalized the offer.
+
+============================================================
+12. STARTER WEBSITE GENERATOR PRODUCT DETAILS
+============================================================
+
+Current goal of Starter generator:
+Let a customer pay for a Starter website, upload approved source material and optional brand/image assets, then automatically generate an original static website from that customer’s specific request and files.
+
+Core requirement:
+The entire Starter site generation must be dynamic and based on what the user requests with the approved file inputs they provide. It must not use one fixed template and simply fill in data.
+
+Payment gating:
+- Stripe checkout gates Starter access.
+- Customers should not be able to access the intake/upload until payment is complete.
+- Server-side session verification is required.
+- Frontend access alone is not enough.
+
+Main source material upload:
+Customers can upload one required main source file.
+
+Accepted main/supporting source file types:
+- PDF
+- DOCX
+- TXT
+- MD / Markdown
+- CSV
+- JSON
+
+Optional supporting materials:
+Customers can upload additional notes, case studies, testimonials, service lists, project descriptions, product/service descriptions, event details, portfolio notes, or other approved documents.
+
+Optional image/brand assets:
+- Headshot, founder photo, or hero image
+- Logo or personal mark
+- Additional website/gallery images
+
+Accepted image formats:
+- PNG
+- JPEG/JPG
+- WEBP
+- SVG for logo/personal mark
+
+Starter website purpose options:
+- Let the generator decide / adaptive
+- Student / internship portfolio
+- Business professional profile
+- Job seeker / career transition
+- Hobbyist / personal project showcase
+- Consultant / independent service provider
+- Researcher / academic profile
+- Company / small business website
+- Creator / portfolio / personal brand
+- Product / service landing page
+- Nonprofit / community project
+- Event / campaign page
+
+Starter color theme options:
+- Custom colors
+- Navy and Gold
+- Blue and Orange
+- Green and Gold
+- Charcoal and Teal
+- Burgundy and Rose
+
+Known starter color presets:
+- Navy and Gold: #13294B and #C99700
+- Blue and Orange: #0F4C81 and #F97316
+- Green and Gold: #14532D and #D97706
+- Charcoal and Teal: #111827 and #0891B2
+- Burgundy and Rose: #7F1D1D and #DB2777
+
+Starter visual style options:
+- Adaptive to source material and prompt
+- Technical / engineering portfolio
+- Executive and polished
+- Bold, modern, high contrast
+- Editorial storytelling
+- Minimal and refined
+
+Design direction input:
+The customer can provide open-ended instructions such as desired tone, offer, audience, brand style, sections, what to emphasize, what to avoid, and how the site should feel.
+
+Privacy exclusions:
+Customers can choose to exclude:
+- Name
+- Email
+- Phone number
+- Location
+- Work experience
+- Education
+- Skills
+- Affiliations
+
+Other privacy notes:
+Customers can say things like “Do not mention my current employer, graduation year, GPA, address, or specific client names.”
+
+Website concern policy:
+If the site does not fairly reflect the approved source material, the customer can submit a website concern. If a professional consultant on the ALT4U team agrees, ALT4U will provide a free consultant session to fix it.
+
+============================================================
+13. STARTER GENERATION TECHNICAL FLOW
+============================================================
+
+Current intended backend flow:
+1. Customer completes Starter checkout.
+2. Customer uploads approved source material and optional assets.
+3. Backend extracts text from PDF, DOCX, TXT, MD, CSV, or JSON files.
+4. Hugging Face planning model creates a grounded website plan from uploaded material.
+5. The website plan separates source facts from generation instructions.
+6. Backend sanitizes the plan so missing fields remain empty/generic instead of becoming fake names, employers, headlines, summaries, skills, locations, or services.
+7. Hugging Face code-generation model writes original static website files from scratch:
+   - index.html
+   - styles.css
+   - script.js
+8. Backend validates generated files to block unsafe or low-quality output.
+9. Backend writes approved uploaded images into the generated site’s assets folder.
+10. Generated site is pushed to GitHub.
+11. Generated site is deployed to Vercel.
+12. Supabase persists the order/site information.
+13. The customer receives the live website link and GitHub repo link.
+
+Important grounding rule:
+The generator must not invent names, employers, headlines, taglines, summaries, skills, locations, experience, education, services, contact details, testimonials, metrics, or proof points unless they are supported by uploaded source material or clearly provided in the customer’s direct design/request instructions.
+
+Important separation rule:
+The system must separate:
+- source_facts: only claims supported by uploaded source material
+- generation_instructions: purpose, colors, visual style, privacy options, assets, and design direction
+
+This separation prevents the model from treating a UI choice like “visual style: executive” as a factual claim about the client.
+
+Important environment rule:
+Starter website generation should use HF_SITE_* variables. Do not point the Starter website generator at old HF_RESUME_* extraction endpoints.
+
+Deprecated/avoid:
+- STARTER_TEMPLATE_ROOT for Starter site generation
+- Legacy resume/profile extraction as the final website-building path
+- Static template filling as the main implementation
+
+Current generated repo contents for each customer site:
+- index.html
+- styles.css
+- script.js
+- website-plan.json
+- generation-metadata.json
+- assets/ folder with approved uploaded images when provided
+
+Quality validation should reject:
+- Placeholder text
+- Template leftovers
+- External scripts
+- Iframes
+- External form actions
+- Remote CSS imports
+- Unsafe JavaScript
+- Fake sample employers
+- Fake identities
+- Hallucinated “Contact” names
+- Hallucinated “VeryEmployed” employer
+- Unsupported generated fields
+- Broken static-site links
+
+Known prior error that must be avoided:
+The Hugging Face website extraction/reviewer previously failed because a model invented facts such as name “Contact,” employer “VeryEmployed,” unsupported headline/tagline/summary/skills/location/privacy_exclusions/design_direction/site_purpose/visual_style fields, and inaccurate experience/education. The current generator must not fail by requiring unsupported factual profile fields.
+
+============================================================
+14. VERCEL PUBLIC LINK REQUIREMENT
+============================================================
+
+Current issue observed:
+Generated Vercel preview/deployment URLs can redirect users in Incognito to a Vercel login page if Vercel Deployment Protection / Vercel Authentication is enabled. That means the link is not accessible by everyone.
+
+Requirement:
+When ALT4U deploys a generated Starter website, the app must return a public live link that anyone can open without logging into Vercel.
+
+Implementation direction:
+- Deploy generated sites as production deployments when appropriate.
+- Return the public production alias/domain, not a protected preview/deployment-specific URL.
+- Verify the final URL with an unauthenticated HTTP GET.
+- The verification must ensure the response is status 200 and not a redirect to Vercel login, SSO, /sso-api, or an authentication page.
+- If the check fails, the backend should return a clear error that the deployment exists but is protected by Vercel Deployment Protection and must be made public.
+
+Manual Vercel fix direction:
+Project Settings → Deployment Protection → disable Vercel Authentication or set protection to None for public generated websites.
+
+Do not give users a link that only the Vercel account owner can open.
+
+============================================================
+15. CURRENT TECH STACK / PROJECT ARCHITECTURE
+============================================================
+
+Current project type:
+Static HTML/CSS/JS frontend with Express backend.
+
+Root project package details:
+- Node >= 20
+- Express backend entry through server.js
+- Static HTML pages
+- No build step required for static HTML + Express server
+- Vercel can run the Express app from the root server.js entrypoint
+
+Important dependencies / tools:
+- express
+- cors
+- helmet
+- express-rate-limit
+- cookie-parser
+- jsonwebtoken
+- bcryptjs
+- multer
+- nodemailer
+- stripe
+- uuid
+- pdf-parse
+- mammoth
+- @supabase/supabase-js
+- three
+- @met4citizen/talkinghead
+
+Database/storage direction:
+- SQLite may be used locally/demo mode.
+- Vercel SQLite through /tmp is not permanent and should not be considered production storage.
+- Supabase is used or intended for Starter website customer/order/file persistence.
+- For real production, use hosted persistent storage such as Supabase, Neon, Turso, Vercel Postgres/Storage, etc.
+
+Key backend route areas:
+- auth
+- users
+- ask
+- chat
+- consulting
+- contact
+- stripe
+- websites
+- videos
+- voice
+- tts
+- webhook
+
+Key dynamic Starter service:
+backend/services/starterWebsiteService.js
+
+Key Starter route:
+backend/routes/websites.js
+
+Key frontend pages:
+- index.html
+- consulting.html
+- websites.html
+- about.html
+- contact.html
+- ask.html
+- chat.html
+- lessons.html
+- videos.html
+- studio.html
+- membership.html
+- b2b-admin.html
+
+Key frontend JS:
+assets/app.js
+
+Key frontend styles:
+assets/styles.css
+
+============================================================
+16. ENVIRONMENT VARIABLES / CONFIGURATION AREAS
+============================================================
+
+Do not publish real secret values. Only names and placeholders belong in public docs.
+
+Core app variables:
+NODE_ENV
+PORT
+DB_PATH
+DOMAIN
+
+Auth variables:
+JWT_SECRET
+JWT_REFRESH_SECRET
+JWT_ACCESS_EXPIRES
+JWT_REFRESH_EXPIRES
+
+Stripe variables:
+STRIPE_SECRET_KEY
+STRIPE_WEBHOOK_SECRET
+STRIPE_PRICE_CONSULTING_SESSION
+STRIPE_CONSULTING_SESSION_AMOUNT
+STRIPE_CONSULTING_PRODUCT_ID
+STRIPE_PRICE_WEBSITE_STARTER
+STRIPE_WEBSITE_STARTER_PRODUCT_ID
+STRIPE_WEBSITE_STARTER_AMOUNT
+STUDENT_STARTER_DISCOUNT_PERCENT
+STRIPE_PRICE_WEBSITE_PROFESSIONAL
+STRIPE_WEBSITE_PROFESSIONAL_AMOUNT
+Legacy membership variables may exist but membership is not the current primary launch service:
+STRIPE_PRICE_PLUS_MONTHLY
+STRIPE_PRICE_PREMIUM_MONTHLY
+
+Supabase variables:
+SUPABASE_URL
+SUPABASE_SERVICE_KEY
+SUPABASE_RESUME_BUCKET
+
+Starter automation variables:
+GITHUB_TOKEN
+VERCEL_TOKEN
+VERCEL_PROJECT_NAME
+VERCEL_PROJECT_ID
+VERCEL_TEAM_ID
+VERCEL_SHARED_PROJECT_PROD
+
+Hugging Face chat variables:
+HF_CHAT_API_URL
+HF_SPACE_URL
+HF_API_TOKEN
+HF_CHAT_MODEL
+HF_CHAT_TIMEOUT_MS
+HF_CHAT_MAX_TOKENS
+HF_CHAT_TEMPERATURE
+
+Hugging Face dynamic Starter website variables:
+HF_SITE_PLAN_MODEL
+HF_SITE_PLAN_BACKUP_MODEL
+HF_SITE_GENERATION_MODEL
+HF_SITE_GENERATION_BACKUP_MODEL
+HF_SITE_PLAN_API_URL
+HF_SITE_PLAN_BACKUP_API_URL
+HF_SITE_GENERATION_API_URL
+HF_SITE_GENERATION_BACKUP_API_URL
+HF_SITE_TIMEOUT_MS
+HF_SITE_PLAN_MAX_TOKENS
+HF_SITE_MAX_TOKENS
+HF_SITE_PLAN_TEMPERATURE
+HF_SITE_TEMPERATURE
+HF_SITE_SOURCE_MAX_CHARS
+
+Deprecated for Starter website generation:
+HF_RESUME_* should not be used for Starter site generation.
+
+Email/SMTP variables:
+SMTP_HOST
+SMTP_PORT
+SMTP_USER
+SMTP_PASS
+SMTP_FROM
+ADMIN_EMAIL
+
+Current SMTP direction:
+Gmail SMTP can be used with smtp.gmail.com and port 587. Gmail requires a Google App Password, not the normal Gmail password.
+
+============================================================
+17. AI CHAT / SUPPORT COMPANION DIRECTION
+============================================================
+
+Chat feature direction:
+ALT4U has or plans a chat help page where users can ask questions in plain English. The chat support companion is named Danish.
+
+Chat page message:
+Chat With Danish
+Ask questions in plain English. Danish is patient, friendly, and non-judgmental.
+
+Interactive talking avatar status:
+The interactive talking avatar presenter is planned for a future update and should not be presented as fully launched unless it is actually production-ready.
+
+Hugging Face chat options:
+- Local CPU endpoint
+- Hugging Face Space endpoint
+- Hugging Face hosted inference API
+- Built-in local fallback if provider is unavailable
+
+Danish support companion tone:
+Patient, practical, inclusive, jargon-free, beginner-friendly, nonjudgmental.
+
+Goal of chat:
+Make technology feel approachable for beginners and older adults, not like a power-user assistant.
+
+============================================================
+18. VIDEO / LESSON / AVATAR ROADMAP
+============================================================
+
+Original/future platform direction:
+ALT4U is a video-first technology learning app with short animated lessons, guided walkthroughs, simple chat, and consulting options.
+
+Important current launch constraint:
+Do not publicly launch heavy video/avatar generation features until GPU/cloud infrastructure is ready. These should be hidden or presented as Coming Soon.
+
+No-GPU video pipeline direction:
+A polished Remotion animated lesson pipeline exists for no-GPU testing and content creation. It can render animated lessons with captions and a cartoon presenter without requiring a GPU.
+
+No-GPU video pipeline features:
+- Remotion animated lesson renderer
+- Timed transcript captions
+- Motion graphics
+- Neural-network visual motion
+- Animated phone UI
+- Email shield visuals
+- Map route drawing
+- Recommendation cards
+- AI workflow cards
+- Privacy controls
+- Fact-check scanning
+- Progress bar
+- Cartoon presenter
+- MP4 and HLS export direction
+
+AI Basics lesson example:
+There is an AI Basics video/lesson direction used for testing.
+
+Future GPU/cloud avatar/video direction:
+- EchoMimicV2 for face-driven avatar video
+- HunyuanVideo for video generation
+- Wan2 / Wan2.2 for video/background generation
+- Voice cloning / narration generation
+- FFmpeg composition
+- Avatar overlay + background + captions to final MP4
+
+Recommended content-production direction:
+For ALT4U educational videos, use patient, clear, tutorial-style education with reliable narration, stable UI walkthroughs, readable text, and consistent branding. Qwen/Wan-style tools may be sufficient for marketing-style visuals and website hero clips but not necessarily for a full production engine.
+
+Suggested video production workflow:
+- Keep a visual bible: logo, colors, background, character, lens, aspect ratio, lighting.
+- Generate still keyframes.
+- Build multiple short clips such as 4 x 15-second clips.
+- Use AI b-roll plus real website screenshots.
+- Overlay clean text manually.
+- Use clear narration.
+- Use manual captions for readability.
+
+Potential video/lesson topics:
+- AI basics
+- Bluetooth pairing
+- Scam protection / IRS scam awareness
+- Business software basics
+- Website basics
+- Workflow automation basics
+- Online safety
+- Choosing AI tools
+- How to use apps and devices
+- Beginner-friendly technology walkthroughs
+
+============================================================
+19. FUTURE B2B AI SUITE DIRECTION
+============================================================
+
+Future vision:
+ALT4U may grow into a large B2B AI suite for small and established businesses. The suite would help businesses learn, customize, automate, and manage AI tools from one place.
+
+Tiered future concept:
+1. Learning tier
+Help businesses understand AI and technology through beginner-friendly lessons, explainers, walkthroughs, and consulting support.
+
+2. Customization tier
+Help businesses adapt AI tools, chatbots, automations, and internal workflows to their specific needs.
+
+3. AI platform tier
+Provide a larger, unified AI platform for automating, analyzing, and scaling business processes from one place.
+
+Future suite capabilities may include:
+- Business AI assistants
+- Custom chatbots
+- Workflow automation
+- Internal dashboards
+- Knowledge-base Q&A
+- Customer support assistants
+- Content generation workflows
+- Data analysis support
+- Tool recommendation
+- Business process guidance
+- AI agent customization
+- White-label assistant configurations
+
+Current admin/internal direction:
+There is a B2B/admin-style interface in the project with OpenClaw agent customization beta language. Treat OpenClaw as an internal/working/beta direction unless explicitly approved for public branding.
+
+Do not present the full B2B suite as fully live unless the underlying product is ready.
+
+============================================================
+20. PAYMENT AND CUSTOMER FLOW DIRECTION
+============================================================
+
+Current payment tools:
+Stripe is used for paid consulting and website-building flows.
+
+Consulting checkout:
+$70 / 30-minute consulting session.
+
+Starter checkout:
+$199 one-time Starter website generator access.
+
+Student discount:
+- .edu email verification
+- 6-digit verification code
+- 25% off Starter checkout by default
+- Student price at 25% off: $149.25
+
+Professional checkout:
+$1,199 one-time professional website request/intake direction.
+
+Access behavior:
+- Payment unlocks scheduling or website upload/intake.
+- Starter payment unlocks source material upload and dynamic generation.
+- Professional payment unlocks professional intake.
+
+Email behavior:
+ALT4U should email the customer when the Starter website is live, including:
+- Live website link
+- GitHub repository link
+- Explanation that approved source material and brand choices were turned into a Starter website
+- Concern/report path if the site does not fairly reflect the approved source material
+
+============================================================
+21. TRUST, PRIVACY, AND SECURITY POSITIONING
+============================================================
+
+Trust message:
+ALT4U should be careful with client data and client/customer information. Privacy and trust are core values.
+
+Public privacy language direction:
+We handle your data and your clients’ data with care, and we build security into everything we create.
+
+Starter privacy controls:
+The generator gives customers control over what should not appear in their generated website.
+
+Security-aware services:
+Private consulting can include reviewing data security and online safety posture.
+
+Do not expose:
+- API keys
+- Vercel tokens
+- GitHub tokens
+- Stripe secrets
+- Supabase service keys
+- SMTP passwords
+- JWT secrets
+- Customer files
+- Private customer details that were excluded
+
+============================================================
+22. ACCEPTABLE PUBLIC CLAIMS RIGHT NOW
+============================================================
+
+Safe current claims:
+- ALT4U offers website development.
+- ALT4U offers AI consulting.
+- ALT4U offers workflow automation guidance and implementation.
+- ALT4U offers private consulting sessions.
+- ALT4U offers a Starter website generator product.
+- ALT4U offers a Professional website-building option.
+- ALT4U helps small businesses, creators, professionals, and organizations.
+- ALT4U communicates in plain English.
+- ALT4U focuses on practical technology solutions.
+- ALT4U is building toward future video learning and AI platform features.
+
+Claims that require caution:
+- Full AI video generation platform is live.
+- Full AI avatar studio is live.
+- Full membership/subscription learning platform is live.
+- Full all-in-one B2B AI suite is live.
+- Premium website tier is live.
+- Custom domain setup is included with Starter.
+- Starter includes human consultant-guided design.
+- Any specific number of clients, revenue, savings, hours saved, success rate, or testimonials unless real proof is provided.
+
+============================================================
+23. COPY BLOCKS THAT CAN BE USED BY A WEBSITE GENERATOR
+============================================================
+
+Short homepage hero option:
+A Little Tech For You helps small businesses, creators, and professionals build websites, use AI tools, and automate everyday work — without the jargon.
+
+Alternate homepage hero option:
+Practical websites, AI tools, and automation for people who need technology to actually work.
+
+Short mission block:
+Technology should not feel like a wall between you and your goals. ALT4U helps you turn confusing tools into practical systems you can understand, use, and grow with.
+
+Short service intro:
+Whether you need a website, an AI strategy, a chatbot, an automation, or a clear plan for your tech stack, we help you move from “I need something” to “this actually works.”
+
+Consulting CTA block:
+Need help deciding what to build? Book a private consulting session and walk away with a clear action plan.
+
+Website-building CTA block:
+Need a professional website quickly? Choose Starter for a fast AI-assisted build from your approved materials, or choose Professional for a more guided custom website process.
+
+Future roadmap block:
+ALT4U is growing into a larger learning and AI platform, including beginner-friendly video lessons, guided walkthroughs, chat support, and business AI tools. For now, we are focused on delivering practical consulting and website services that people can use immediately.
+
+Trust block:
+We keep things clear, practical, and respectful. You should always know what is being built, why it matters, and how it helps your business.
+
+============================================================
+24. WEBSITE GENERATION INSTRUCTIONS FOR ALT4U SITE
+============================================================
+
+If this document is fed into a website generator to create an ALT4U website, the generator should:
+
+1. Build a modern, clean, professional website for A Little Tech For You.
+2. Emphasize current live services: website development, website building, private consulting, AI consulting, workflow automation, custom tools.
+3. Treat video learning, AI Studio, avatar tools, membership, and large B2B suite as future/coming soon unless specifically told otherwise.
+4. Keep the brand voice simple, practical, human, and beginner-friendly.
+5. Avoid generic AI startup language.
+6. Avoid fake testimonials, fake metrics, and fake clients.
+7. Avoid making ALT4U sound like a nonprofit.
+8. Use blue/orange/navy/light neutral design direction unless another approved logo/color asset is provided.
+9. Use strong calls to action for “Book a Consultation” and “Start Your Website.”
+10. Use clear service cards and simple explanations.
+11. Include a section explaining how ALT4U works with clients.
+12. Include an about section explaining that ALT4U is starting with practical services and growing into a larger AI platform.
+13. Mention plain-English communication and practical outcomes.
+14. Do not claim full custom domain setup is included in Starter.
+15. Do not describe Starter as just filling a template.
+16. Describe Starter as dynamic website generation from approved customer-provided source material.
+17. Keep future roadmap truthful.
+18. Make the site mobile-friendly and accessible.
+19. Keep nav simple for launch.
+20. Do not expose technical secrets or environment variables publicly.
+
+============================================================
+25. KNOWN FILES / ASSETS IN THE CURRENT PROJECT
+============================================================
+
+Logo/image assets observed in the project:
+- ALT4U.png
+- ALT4U_Logo1.png
+- ALT4U_Logo2.png
+- logo-at.svg
+- danish.jpg
+- danish_reference.jpg
+- danish-avatar-haired-stage.png
+- danish-avatar-haired-stage-20260605.png
+- sunny-avatar.png
+- sunny-avatar-key.png
+- image.png
+- mariana.jpg
+
+Video/media assets observed:
+- videos/ai-basics.mp4
+- samples/danish1.wav
+- inputs/danish_reference.jpg
+
+Important docs observed:
+- README.md
+- DEPLOY_VERCEL.md
+- HUGGINGFACE_CHAT.md
+- DYNAMIC_WEBSITE_GENERATION.md
+- STARTER_DYNAMIC_FIXES.md
+- NO_GPU_VIDEO_PIPELINE.md
+- POLISHED_NO_GPU_VIDEO_PIPELINE.md
+- AVATAR_TALKINGHEAD.md
+
+This document does not include the actual image files. It only records asset names and directions.
+
+============================================================
+26. OPEN ITEMS / DETAILS THAT STILL NEED FINAL BUSINESS CONFIRMATION
+============================================================
+
+These details should be confirmed before a final public launch:
+- Final legal business entity name, if different from A Little Tech For You.
+- Final support email address.
+- Final custom domain and DNS/email hosting setup.
+- Whether danish@alittletechforyou.com will be used publicly.
+- Final logo asset to use.
+- Final refund policy.
+- Final terms of service and privacy policy.
+- Whether Contact page should include phone number, form only, or email only.
+- Whether Business Portal should be visible publicly.
+- Whether Ask/Chat/Lessons/Videos should stay hidden, be Coming Soon, or be published.
+- Whether membership/subscription pages should be removed entirely from nav until ready.
+- Whether Premium tier should have a final price and scope.
+- Whether Professional price should remain $1,199 or be updated.
+- Whether Starter should include any revision policy beyond concern review/free consultant session.
+- Whether customer-generated Starter sites should receive custom domains or only Vercel links.
+- Whether generated Starter repos should be public or private.
+- Whether Vercel deployment protection should be disabled globally for generated sites or handled per project.
+
+============================================================
+27. SINGLE-PARAGRAPH SUMMARY FOR WEBSITE GENERATOR
+============================================================
+
+A Little Tech For You (ALT4U) is a friendly technology consulting and website-building business that helps small businesses, creators, professionals, students, job seekers, organizations, beginners, and future older-adult learners use technology practically. Its current live focus is website development, private consulting, AI consulting, workflow automation, chatbots/AI assistants, custom internal tools, and tech strategy support. Its main offers are a $70/30-minute private consulting session, a $199 one-time Starter website generator with .edu student discount, and a $1,199 one-time Professional website-building option, with Premium coming soon. The brand voice should be plain-English, patient, practical, friendly, premium, and not overly corporate or nonprofit-like. The public site should emphasize current services and honestly mark future video learning, chat/avatar tools, membership, AI Studio, and the larger B2B AI suite as coming soon or in development. The visual style should be modern, clean, approachable, and tech-oriented, using blue/orange/navy/neutral colors. The Starter website generator must be described as dynamic website generation from approved customer source material and request details, not a fixed template filler. The site should include clear CTAs for booking a consultation and starting a website, explain how ALT4U works, and build trust through clarity, privacy, practical outcomes, and no-jargon communication.
+
+END OF DOCUMENT
